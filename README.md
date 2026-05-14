@@ -1,6 +1,6 @@
 # Wind Turbine Modbus TCP Simulator & Collector
 
-A Python implementation of a wind turbine RTU (Remote Terminal Unit) Modbus TCP server and a SCADA-style data collector. Built to demonstrate OT protocol fluency, real-world SCADA data modeling, and the foundation for cloud IoT integration with AWS IoT Core and AWS IoT SiteWise.
+A Python implementation of a wind turbine RTU (Remote Terminal Unit) Modbus TCP server and a SCADA-style data collector. Built to demonstrate OT protocol, real-world SCADA data modeling, and the foundation for cloud IoT integration with AWS IoT Core and AWS IoT SiteWise.
 
 ---
 
