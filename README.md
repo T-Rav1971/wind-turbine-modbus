@@ -6,7 +6,7 @@ A Python implementation of a wind turbine RTU (Remote Terminal Unit) Modbus TCP 
 
 ## Background
 
-In utility-scale wind farms, turbine controllers and site UCCs (Unit Control Computers) expose telemetry via Modbus TCP to SCADA front-end processors. This data is then forwarded to central historians (e.g. OSIsoft PI) via OPC DA.
+In utility-scale wind farms, turbine controllers and site UCCs expose telemetry via Modbus TCP to SCADA front-end processors. This data is then forwarded to central historians (e.g. OSIsoft PI) via OPC DA.
 
 This project simulates that southbound layer — a turbine RTU running as a Modbus TCP server — and implements a collector that mirrors how a site UCC polls field devices. It forms the foundation for Project that does SCADA to AWS IoT Core pipeline in this series.
 
