@@ -34,7 +34,7 @@ This project simulates that southbound layer — a turbine RTU running as a Modb
 └─────────────────────────────────────────────────────────┘
                                           │
                                           ▼
-                               (Project 2) AWS IoT Core
+                               (Project NeXt) AWS IoT Core
                                → MQTT → SiteWise / PI
 ```
 
