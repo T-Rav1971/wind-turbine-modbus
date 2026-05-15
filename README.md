@@ -29,7 +29,7 @@ This project simulates that southbound layer — a turbine RTU running as a Modb
 │  │  active power       │       │  data/latest.json    │ │
 │  │  grid voltage/freq  │       │                      │ │
 │  │  temperatures       │       │ Auto-reconnects on   │ │
-│  │  alarms / state     │       │ connection loss       │ │
+│  │  alarms / state     │       │ connection loss      │ │
 │  └─────────────────────┘       └──────────────────────┘ │
 └─────────────────────────────────────────────────────────┘
                                           │
